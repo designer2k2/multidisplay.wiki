@@ -16,3 +16,4 @@
       * [V2 LCD, buttons, shiftlight](hardware_interface)
       * [V2 sensor connection](hardware_sensor_connection)
       * [V2 actuator connection](hardware_actuator_connection)
+      * [V2 blueooth connection](hardware_bluetooth_connection)
