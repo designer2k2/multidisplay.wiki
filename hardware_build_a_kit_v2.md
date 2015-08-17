@@ -65,15 +65,15 @@ or flash one of the prebuild images [V2FlashPrebuildImages]
 
 ## connect the sensors
 
-Connect all the sensors like described here: [[hardware_sensor_conncetion|Connect the Sensors]]
+Connect all the sensors like described here: [[hardware_sensor_conncetion]]
 
 ## connect the actuators
 
-Connect all the actuators like described here: [[hardware_actuator_connection|Connect the Actuators]]
+Connect all the actuators like described here: [[hardware_actuator_connection]]
 
 ## connect bluetooth module
 
-[[hardware_bluetooth_connection|connect a bluetooth module]]
+[[hardware_bluetooth_connection]]
 
 
 Done!
