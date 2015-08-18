@@ -11,7 +11,7 @@ The MD01 and the MD02 are connected with a RJ45 cable
 
 # Main print, MD01 & Seeeduino Mega 
 
-https://multidisplay.googlecode.com/svn/pictures/mainprint_V2.png
+[[img/mainprint_V2.png]]
 
 ## Supply 
 
@@ -53,7 +53,7 @@ PWM output with mosfet stage to drive the N75 valve used for boost regulation.
 
 # Interface print, MD02 & MD03 
 
-https://multidisplay.googlecode.com/svn/pictures/interface_V2.png
+[[img/interface_V2.png]]
 
 ## 7 Pin connection 
 
