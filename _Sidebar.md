@@ -17,5 +17,5 @@
       * [V2 sensor connection](hardware_sensor_connection)
       * [V2 actuator connection](hardware_actuator_connection)
       * [V2 blueooth connection](hardware_bluetooth_connection)
-   * [LCD connection](LCD)
-   * [Bus between md01 and md02](Bus)
+   * [LCD connection](LCD.md)
+   * [Bus between md01 and md02](Bus.md)
