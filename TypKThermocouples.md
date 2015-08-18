@@ -12,7 +12,7 @@ Or make it with a Lookup Table. Im using a Lookup Table, more in the Details.
 
 ## Schematics
 
-The Schematics: [[TypK_Mux2.T3001]](files/TypK_Mux2.T3001)
+The Schematics: [TypK_Mux2.T3001](files/TypK_Mux2.T3001)
 
 The Print in 3d:
 
