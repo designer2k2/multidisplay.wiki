@@ -19,3 +19,4 @@
       * [V2 blueooth connection](hardware_bluetooth_connection)
    * [LCD connection](LCD)
    * [Bus between md01 and md02](Bus)
+   * [RPM measurement](RPM)
