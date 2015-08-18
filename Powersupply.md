@@ -13,7 +13,7 @@ So this will hopefully do it:
 
 [[img/Supply01.gif]]
 
-The Target Schematics can be downloaded here: [[Versorgung01.T3001]](files/Versorgung01.T3001)
+The Target Schematics can be downloaded here: [Versorgung01.T3001](files/Versorgung01.T3001)
 
   * L1 is ratet at 2A, to handle the current.
   * D1 is also ratet at 2A.
