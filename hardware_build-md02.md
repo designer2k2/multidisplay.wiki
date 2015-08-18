@@ -11,27 +11,27 @@ The Print has 2x8 Analog Inputs and 6 I/O Lines what makes it like a interface p
 
 You can find all the information inside the Target File:
 
-http://multidisplay.googlecode.com/files/MD02_02.T3001
+[MD02_02.T3001](files/MD02_02.T3001)
 
 The latest Version: (2nd Edition):
 
-http://multidisplay.googlecode.com/files/MD02_03.T3001
+[MD02_03.T3001](files/MD02_03.T3001)
 
 Please also use this to create the Layout for etching!
 
 Circuit diagram with polarity markings:
-![pcb scheme](http://mycorrado.de/public/md/md02-aufbau.jpg)
+[[img/md02-aufbau.jpg]]
 
 ## Positions
 
 Top:
-http://multidisplay.googlecode.com/svn/pictures/pcb-pics/md23_Stop.png
+[[img/md23_Stop.png]]
 
 **WARNING, do not assemble the bottom 3 SMD Leds & Resistors! They are wired on MD03 to the Multiplexer, if the Leds are connectet the Multiplexer does not work properly!**
 
 
 Bottom:
-http://multidisplay.googlecode.com/svn/pictures/pcb-pics/md23_Sbot.png
+[[img/md23_Sbot.png]]
 (attention, this view is "through", not flipped like it would be in real!) 
 
 
@@ -55,14 +55,14 @@ Amount|Name|Value|Body|Layer|
 
 ## Assembly
 SMD:
- http://lh4.ggpht.com/_06lZfFsoZas/Stinzy3I7vI/AAAAAAAAEcA/Lox73ci0WYM/s288/161020092203.jpg
+ [[img/161020092203.jpg]]
 
 *WARNING, do not assemble the bottom 3 SMD Leds & Resistors! They are wired on MD03 to the Multiplexer, if the Leds are connectet the Multiplexer does not work properly!
 
 
 Top finished
- http://lh6.ggpht.com/_06lZfFsoZas/Stin7DbhnmI/AAAAAAAAEaU/ZE25E1fvQRw/s400/161020092209.jpg
+[[img/161020092209.jpg]]
 
 Bottom finished:
- http://lh6.ggpht.com/_06lZfFsoZas/Stin8DR5lWI/AAAAAAAAEaY/WLRd7qFpwNM/s400/161020092210.jpg
+[[img/161020092210.jpg]]
 (END)
