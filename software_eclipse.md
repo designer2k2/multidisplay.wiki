@@ -26,13 +26,13 @@ Windows 8.1 (32 / 64bit) needs a fixed dll (just copy into the utils\bin directo
 
   - checkout the projects from git: *File -> Import -> git -> Projects from git*
    - V2 newest development version
-    1. git@github.com:designer2k2/multidisplay.git
-    2. git@github.com:digifant/multidisplay-lib.git
+    1. https://github.com/digifant/multidisplay-lib.git
+    2. https://github.com/designer2k2/multidisplay.git
 
 ## build the sourcecode
 
  - set the build configurations for both projects to Release: *right click on the 2 projects -> Build Configurations -> Set Active -> Release*
- - build first the arduinoDuemilanoveCore lib: *right click on the project -> build project*
+ - build first the multidisplay-lib: *right click on the project -> build project*
  - build the main multidisplay project: *right click on the project -> build project*
  - customize the multidisplay sourcecode the your car environment: see #defines in MultidisplayDefines.h
  - after changing something in MultdisplayDefines.h you must rebuild the project!
