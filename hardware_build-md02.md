@@ -37,22 +37,21 @@ http://multidisplay.googlecode.com/svn/pictures/pcb-pics/md23_Sbot.png
 
 ### Partlist
 
-<table>
-  <tr><td>Amount</td><td>Name</td><td>Value</td><td>Body</td><td>Layer</td></tr>
-  <tr><td>1</td><td>C1</td><td>470µF</td><td>C_ELKO_RM5,08_DM10</td><td>top</td></tr>
-  <tr><td>3</td><td>C2,C3,C4</td><td>100NF</td><td>C_RM5,08</td><td>top</td></tr>
-  <tr><td>1</td><td>D1</td><td>CS1</td><td>1206</td><td>top</td></tr>
-  <tr><td>5</td><td>D2,D3,D4,D5,D6</td><td>SMD LED</td><td>1206</td><td>top</td></tr>
-  <tr><td>2</td><td>IC1,IC2</td><td>MCP3208</td><td>DIL16</td><td>top</td></tr>
-  <tr><td>1</td><td>IC6</td><td>PCF8574P</td><td>DIL16</td><td>top</td></tr>
-  <tr><td>1</td><td>K1</td><td>V1</td><td>RJ45_GESCHIRMT_LIEGEND_NIEDRIG</td><td>top</td></tr>
-  <tr><td>1</td><td>K2</td><td>MCP_2</td><td>1X08_BUCHSE</td><td>bottom</td></tr>
-  <tr><td>1</td><td>K3</td><td>MCP_1</td><td>1X08_BUCHSE</td><td>bottom</td></tr>
-  <tr><td>1</td><td>K4</td><td>IO</td><td>1X06_BUCHSE</td><td>bottom</td></tr>
-  <tr><td>1</td><td>K5</td><td>5V</td><td>1X04_BUCHSE</td><td>bottom</td></tr>
-  <tr><td>1</td><td>K6</td><td>GND</td><td>1X04_BUCHSE</td><td>bottom</td></tr>
-  <tr><td>6</td><td>R1,R2,R3,R4,R5,R6</td><td>150</td><td>1206</td><td>top</td></tr>
-</table>
+Amount|Name|Value|Body|Layer|
+|-----|---|----|---|----|
+|1     |C1  |470µF|C\_ELKO\_RM5,08\_DM10|top  |
+|3     |C2,C3,C4|100NF|C\_RM5,08|top  |
+|1     |D1  |CS1  |1206|top  |
+|5     |D2,D3,D4,D5,D6|SMD LED|1206|top  |
+|2     |IC1,IC2|MCP3208|DIL16|top  |
+|1     |IC6 |PCF8574P|DIL16|top  |
+|1     |K1  |V1   |RJ45\_GESCHIRMT\_LIEGEND\_NIEDRIG|top  |
+|1     |K2  |MCP\_2|1X08\_BUCHSE|bottom|
+|1     |K3  |MCP\_1|1X08\_BUCHSE|bottom|
+|1     |K4  |IO   |1X06\_BUCHSE|bottom|
+|1     |K5  |5V   |1X04\_BUCHSE|bottom|
+|1     |K6  |GND  |1X04\_BUCHSE|bottom|
+|6     |R1,R2,R3,R4,R5,R6|150  |1206|top 
 
 ## Assembly
 SMD:
