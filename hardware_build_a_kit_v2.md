@@ -24,14 +24,14 @@ on the MD03 print the amplifier gain from the LTC1050 must be set to 95, but its
  - Step 1
  Measure the real resistance of R11
 
-  http://lh5.ggpht.com/_06lZfFsoZas/StyjY2A9VAI/AAAAAAAAEds/Z0E7YJzeHs0/s800/cal01.png
+  [[/img/cal01.png]]
 
  it should be 100, but you need to measure it at least down to 0.1 Ohm (like 99.5Ohms)
 
  - Step 2
  Calculate the total Value of R7 and R8(Potentiometer)
 
-  http://lh3.ggpht.com/_06lZfFsoZas/StykmFlSxdI/AAAAAAAAEdw/Hwg7gl-mrFI/s800/cal02.png
+  [[img/cal02.png]]
 
  The calculation is simple: R7+R8 = (R11*95)-R11
  For our example: R7+R8 = (100*95)-100 = (9500)-100 = 9400
@@ -41,7 +41,7 @@ on the MD03 print the amplifier gain from the LTC1050 must be set to 95, but its
  - Step 3
  Set R7 and R8 to the calculated value.
  
-  http://lh6.ggpht.com/_06lZfFsoZas/StymXfZ0gzI/AAAAAAAAEd0/REBti-wZwOA/s800/cal03.png
+  [[img/cal03.png]]
 
  on IC3 (LTC1050) Pin 2 and Pin 6, marked red , you can measure R7 and R8. 
 
