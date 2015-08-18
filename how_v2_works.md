@@ -82,3 +82,51 @@ Analog to digial converters for all the sensor signals
 ## PCF8574 
 
 Port expander to generate additional I/O needed for the analog mux
+
+### Connections
+
+MCP3208/1:
+|1|VDO 1|
+|---|:----|
+|2|VDO 2|
+|3|VDO 3|
+|4|VDO 4|
+|5|VDO 5|
+|6|VDO 6|
+|7|Boost 1 (MPX4250AP)|
+|8|Boost 2 (MPX4250AP)|
+
+MCP3208/2:
+|1|Input from LTC1050|
+|---|:-----------------|
+|2|Input from LM35   |
+|3|Lambda            |
+|4|RPM (LM2907)      |
+|5|LMM               |
+|6|Throttle          |
+|7|Open              |
+|8|Open              |
+
+PCF8574:
+|1|74HTC4051 S0|
+|---|:-----------|
+|2|74HTC4051 S1|
+|3|74HTC4051 S2|
+|4|MCP3208/1 CS|
+|5|MCP3208/2 CS|
+|6|Open        |
+|7|Open        |
+|8|Open        |
+
+Interface
+|1|5V|
+|---|---|
+|2|SDA|
+|3|SCL|
+|4|DOUT|
+|5|DIN|
+|6|CLK|
+|7|GND|
+|8|GND|
+(Ground over Shield)
+
