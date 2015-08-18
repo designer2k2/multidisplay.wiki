@@ -44,7 +44,7 @@ Pins on K6: (green wire). Pin 1 directs to the VDO connectors.
 |7  |Thermocouple 6|
 |8  |Thermocouple 7|
 
-![https://multidisplay.googlecode.com/svn/pictures/md_typk.png](https://multidisplay.googlecode.com/svn/pictures/md_typk.png)
+[[md_typk.png]]
 
 # Air mass / RPM / Throttle / Lambda
 
