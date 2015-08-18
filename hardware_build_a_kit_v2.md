@@ -65,7 +65,7 @@ or flash one of the prebuild images [V2FlashPrebuildImages]
 
 ## connect the sensors
 
-Connect all the sensors like described here: [[hardware_sensor_conncetion]]
+Connect all the sensors like described here: [[hardware_sensor_connection]]
 
 ## connect the actuators
 
