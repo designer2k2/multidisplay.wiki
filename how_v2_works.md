@@ -86,6 +86,7 @@ Port expander to generate additional I/O needed for the analog mux
 ### Connections
 
 MCP3208/1:
+
 |1|VDO 1|
 |---|:----|
 |2|VDO 2|
@@ -97,6 +98,7 @@ MCP3208/1:
 |8|Boost 2 (MPX4250AP)|
 
 MCP3208/2:
+
 |1|Input from LTC1050|
 |---|:-----------------|
 |2|Input from LM35   |
@@ -108,6 +110,7 @@ MCP3208/2:
 |8|Open              |
 
 PCF8574:
+
 |1|74HTC4051 S0|
 |---|:-----------|
 |2|74HTC4051 S1|
@@ -119,6 +122,7 @@ PCF8574:
 |8|Open        |
 
 Interface
+
 |1|5V|
 |---|---|
 |2|SDA|
