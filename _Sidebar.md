@@ -20,3 +20,8 @@
    * [LCD connection](LCD)
    * [Bus between md01 and md02](Bus)
    * [RPM measurement](RPM)
+   * [TypK Thermocouples](TypKThermocouples)
+   * [VDO Pressure](VDOPressure)
+   * [VDO Temperature](VDOTemperature)
+   * [Powersupply](Powersupply)
+   * [Boost measurement](Boost)
