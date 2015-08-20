@@ -8,6 +8,7 @@
    * [N900 bluetooth](software_n900_bt)
 
 * [Hardware](hardware)
+   * [PCB Data](hardware_build_pcbs)
    * [Build a kit V2](hardware_build_a_kit_v2)
       * [V2 md01 buildup](hardware_build_v2-md01)
       * [md02 buildup](hardware_build-md02)
