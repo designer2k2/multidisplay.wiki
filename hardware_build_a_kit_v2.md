@@ -22,7 +22,7 @@ How to make the PCB´s:
 on the MD03 print the amplifier gain from the LTC1050 must be set to 95, but its easy to do :)
 
  - Step 1
- Measure the real resistance of R11
+ Measure the real resistance of R6
 
   [[/img/cal01.png]]
 
@@ -33,8 +33,8 @@ on the MD03 print the amplifier gain from the LTC1050 must be set to 95, but its
 
   [[img/cal02.png]]
 
- The calculation is simple: R7+R8 = (R11*95)-R11
- For our example: R7+R8 = (100*95)-100 = (9500)-100 = 9400
+ The calculation is simple: R7+R8 = (R11 * 95)-R11
+ For our example: R7+R8 = (100 * 95)-100 = (9500)-100 = 9400
 
  So we need to set R7 and R8 to 9400Ohms.
 
