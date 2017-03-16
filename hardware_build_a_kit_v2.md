@@ -33,10 +33,10 @@ on the MD03 print the amplifier gain from the LTC1050 must be set to 95, but its
 
   [[img/cal02.png]]
 
- The calculation is simple: R7+R8 = (R11 * 95)-R11
- For our example: R7+R8 = (100 * 95)-100 = (9500)-100 = 9400
+ The calculation is simple: R7+R8 = (R6 * 95)-R6
+ For our example: R7+R8 = (99.5 * 95)-100 = (9452.5)-100 = 9352.5
 
- So we need to set R7 and R8 to 9400Ohms.
+ So we need to set R7 and R8 to 9352.5 Ohms.
 
  - Step 3
  Set R7 and R8 to the calculated value.
