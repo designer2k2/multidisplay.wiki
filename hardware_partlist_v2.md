@@ -52,7 +52,7 @@
 |#|Name|Value|Package|Conrad|Digi-Key|Farnell|Mouser|Reichelt|RS Components| comment |
 |---|:---|:----|:------|:-----|:-------|:------|:-----|:-------|:------------|:--------|
 | 5 | T1, T3, T6, T7, T8 | MMBT2222ALT | SOT23/3 |      | MMBT2222ALT1HTSA1CT-ND |       |      |        | 544-9400    |         |
-| 2 | T2, T5 | BC859C / MMBT2907ALT1 | SOT23/3 |      |        |       |      |        | 544-9438    |         |
+| 2 | T2, T5 | BC859C / MMBT2907ALT1 | SOT23/3 |      | BC859CE6327HTSA1CT-ND |       |      |        | 544-9438    |         |
 | 1 | T4 | FDS8878 | SO8\_SOT96-1 |      |        | 1471693 |      |        | 671-0725    |         |
 | 1 | T9 | BSS138 | SOT23/3 | 152928 |        | 9845330 |      | BSS 138 SMD | 436-5402    |         |
 
