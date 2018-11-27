@@ -102,7 +102,7 @@ SMD:
 |-|Item|Conrad|RS Components|Digi-Key| Reichelt | Mouser |
 |---|:---|:-----|:------------|:-------|:---------|:-------|
 |3x |R1-R3 150 1206 SMD       |-     |223-2142     |        |          | 667-ERJ-P08J151V   |
-|3x |D1-D3 LED Green 1206 SMD |180111|-            |P11537CT-ND|          | 720-LGN971-KN-1 |
+|3x |D1-D3 LED Green 1206 SMD |180111|-            | 160-1169-1-ND |          | 720-LGN971-KN-1 |
 
 Connector:
 
