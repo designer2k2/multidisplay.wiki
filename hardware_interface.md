@@ -24,7 +24,7 @@ for more Information please see [LCD connection](LCD.md)
 
 # Buttons / Shiftlight
 
-The Buttins and the Shiftlight is attached on K8 on the MD01 Print,
+The Buttons and the Shiftlight are attached on K8 on the MD01 Print,
 
 ###Pins on K8 (POTENTIAL ERROR: label on PCB v053 says K5 instead):
 
