@@ -24,7 +24,7 @@ Windows 8.1 (32 / 64bit) needs a fixed dll (just copy into the utils\bin directo
 
  - install eclipse from https://www.eclipse.org/downloads/
  - install eclipse plugins (help->install new software):
-   - C/C++ development tools ( chose *all available sites*, then *Programming Languages -> Eclipse C/C++ Development Tools*)
+   - C/C++ development tools ( chose *all available sites*, then *Programming Languages -> Eclipse C/C++ Development Tools SDK*)
    - avr (add download url http://avr-eclipse.sourceforge.net/updatesite/)
    - subclipse (add download url http://subclipse.tigris.org/update_1.6.x)
 
