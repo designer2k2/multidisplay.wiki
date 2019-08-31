@@ -19,11 +19,10 @@ Windows 8.1 (32 / 64bit) needs a fixed dll (just copy into the utils\bin directo
 ### Mac
 
  - install Java: https://www.eclipse.org/openj9/
- - install eclipse: https://www.eclipse.org/downloads/
 
 # Eclipse
 
- - install eclipse from http://www.eclipse.org/
+ - install eclipse from https://www.eclipse.org/downloads/
  - install eclipse plugins (help->install new software):
    - C/C++ development tools ( chose *all available sites*, then *Programming Languages -> Eclipse C/C++ Development Tools*)
    - avr (add download url http://avr-eclipse.sourceforge.net/updatesite/)
