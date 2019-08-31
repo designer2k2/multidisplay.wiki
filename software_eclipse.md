@@ -16,6 +16,11 @@ Windows 8.1 (32 / 64bit) needs a fixed dll (just copy into the utils\bin directo
  - for Gentoo see http://www.arduino.cc/playground/Linux/Gentoo
  - for Debian GNU Linux see http://www.arduino.cc/playground/Linux/Debian
 
+### Mac
+
+ - install Java: https://www.eclipse.org/openj9/
+ - install eclipse: https://www.eclipse.org/downloads/
+
 # Eclipse
 
  - install eclipse from http://www.eclipse.org/
@@ -27,7 +32,7 @@ Windows 8.1 (32 / 64bit) needs a fixed dll (just copy into the utils\bin directo
   - checkout the projects from git: *File -> Import -> git -> Projects from git*
    - V2 newest development version
     1. https://github.com/digifant/multidisplay-lib.git
-    2. https://github.com/designer2k2/multidisplay.git
+    1. https://github.com/designer2k2/multidisplay.git
 
 ## build the sourcecode
 
