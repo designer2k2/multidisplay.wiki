@@ -19,6 +19,7 @@ Windows 8.1 (32 / 64bit) needs a fixed dll (just copy into the utils\bin directo
 ### Mac
 
  - install Java: https://www.eclipse.org/openj9/
+ - install Cross Pack for AVR® development: https://www.obdev.at/products/crosspack/download.html
 
 # Eclipse
 
@@ -28,8 +29,8 @@ Windows 8.1 (32 / 64bit) needs a fixed dll (just copy into the utils\bin directo
    - avr (add download url http://avr-eclipse.sourceforge.net/updatesite/)
    - subclipse (add download url http://subclipse.tigris.org/update_1.6.x)
 
-  - checkout the projects from git: *File -> Import -> git -> Projects from git*
-   - V2 newest development version
+  - checkout the projects from git: *File -> Import -> git -> Projects from Git (with smart import)*
+   - links to latest development version
      1. multidisplay-lib project: https://github.com/digifant/multidisplay-lib.git
      1. multidisplay project: https://github.com/designer2k2/multidisplay.git
 
