@@ -92,7 +92,8 @@ IO:
 
 |-|Item|Conrad|RS Components|Digi-Key| Reichelt | Mouser | comment |
 |---|:---|:-----|:------------|:-------|:---------|:-------|:--------|
-|1x| IC6 PCF8574                |-     |427-770      |568-1075-5-ND | PCF 8574 P | 771-PCF8574PN |
+|1x| IC6 PCF8574                |-     |427-770      |568-1075-5-ND | PCF 8574 P | 771-PCF8574PN | out ot stock 2021
+|1x| IC6 PCF8574                |-     |-      |- | | 595-PCF8574N  |possible replacement 2021
 |5x| DIL16 Sockel |189626|-            |AE10013-ND|          | 855-D2816-42 | 3 on md02, 1 on md01 (V1) and md03 |
 |2x| IC1, IC2 MCP3208           |-     |379-2516     |MCP3208-BI/P-ND|MCP 3208-CI/P| 579-MCP3208CIP  |
 |1x| C1 470µF    |472387|521-1895     |565-1929-ND|          |  661-ELXZ160ELL471MJC  |
